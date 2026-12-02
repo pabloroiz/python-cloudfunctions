@@ -102,4 +102,4 @@ Feel free to modify the functions or add new ones. Ensure to update `requirement
 
 This project is licensed under the MIT License. See MIT License for details.
 
-Práctica 11 - Cloud Functions.
+Práctica 11 - Cloud Functions
